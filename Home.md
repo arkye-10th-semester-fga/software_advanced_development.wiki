@@ -1,4 +1,4 @@
-Framework: React
+Framework: Spring Web-MVC
 * Arquitetura
   * Pontos de Extensão (Biblioteca, Componentes, Serviços)
     * Hot-spot
